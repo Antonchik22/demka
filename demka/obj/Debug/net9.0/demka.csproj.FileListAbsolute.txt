@@ -1,0 +1,11 @@
+C:\Users\Admin\source\repos\demka\demka\bin\Debug\net9.0\demka.deps.json
+C:\Users\Admin\source\repos\demka\demka\bin\Debug\net9.0\demka.dll
+C:\Users\Admin\source\repos\demka\demka\bin\Debug\net9.0\demka.pdb
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.AssemblyInfo.cs
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.dll
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\refint\demka.dll
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\demka.pdb
+C:\Users\Admin\source\repos\demka\demka\obj\Debug\net9.0\ref\demka.dll
